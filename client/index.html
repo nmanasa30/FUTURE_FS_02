@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini CRM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Client Lead Management System</h1>
+
+    <!-- FORM -->
+    <form id="leadForm">
+      <input type="text" id="name" placeholder="Client Name" required>
+
+      <input type="email" id="email" placeholder="Email" required>
+
+      <input type="text" id="phone" placeholder="Phone Number" required>
+
+      <select id="status">
+        <option value="New">New</option>
+        <option value="Contacted">Contacted</option>
+        <option value="Converted">Converted</option>
+      </select>
+
+      <textarea id="notes" placeholder="Notes"></textarea>
+
+      <button type="submit">Add Lead</button>
+    </form>
+
+    <!-- LEADS -->
+    <div id="leadList"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
